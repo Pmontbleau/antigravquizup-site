@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — AntiGravQuizUp</title>
+  <meta name="description" content="Privacy Policy for AntiGravQuizUp on iOS and iPadOS. Zero ads, zero third-party trackers, private iCloud sync only." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <nav class="topnav" aria-label="Primary">
+        <a class="brand" href="index.html">AntiGravQuizUp</a>
+        <div class="nav-links">
+          <a href="index.html">Overview</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        </div>
+      </nav>
+      <h1>Privacy Policy</h1>
+      <p>AntiGravQuizUp is built privacy-first: zero third-party analytics, zero ad networks, and zero personal data sold or shared.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <span class="pill">Effective Date: December 7, 2026</span>
+      <h2>Summary</h2>
+      <p><strong>AntiGravQuizUp</strong> is an independent trivia game developed by Paul Montbleau. We do not operate proprietary user-tracking servers, display third-party advertisements, or embed third-party analytics SDKs (<code>NSPrivacyTracking = false</code>).</p>
+    </section>
+
+    <section class="card">
+      <h2>1. Data Stored on Your Device &amp; Private iCloud</h2>
+      <ul>
+        <li><strong>Local Storage (SwiftData &amp; UserDefaults):</strong> Your chosen display name, avatar, country selection, topic XP, match history, achievements, tournament brackets, missed-question study deck, and sound/haptics preferences are stored locally on your device.</li>
+        <li><strong>Optional iCloud Sync (CloudKit Private Database &amp; Key-Value Store):</strong> If iCloud Sync is enabled in Profile, your career progress syncs exclusively within your own private Apple iCloud container (<code>iCloud.com.antigrav.antigravquizup</code>). The developer cannot read, access, or sell your private iCloud data.</li>
+        <li><strong>Optional Custom Avatar Photo:</strong> If you choose a custom avatar image using Apple's system Photo Picker, only the selected image is stored locally inside the app's profile record. AntiGravQuizUp never accesses the rest of your photo library.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Multiplayer Services</h2>
+      <ul>
+        <li><strong>Apple Game Center (Optional):</strong> When you sign in to Game Center to play live online 1v1 duels, invite friends, or submit leaderboard scores and achievements, Apple processes your Game Center alias, player identifier, and match transport under Apple's Game Center &amp; Privacy terms.</li>
+        <li><strong>Nearby Wi-Fi / Bluetooth Duels (Local Network Only):</strong> When you host or join a Nearby 1v1 Duel, AntiGravQuizUp uses Apple's <code>MultipeerConnectivity</code> framework with mandatory TLS encryption over your local Wi-Fi or Bluetooth connection. Gameplay packets travel directly peer-to-peer between the two participating devices and never leave your local network.</li>
+        <li><strong>Async Challenge Links &amp; Codes (<code>AQZ1-...</code>):</strong> Challenge codes encode only the topic identifier, question identifiers, your chosen display label, and round answers so a friend can replay the same 7 questions locally. No server stores your challenge codes.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. In-App Purchases &amp; Notifications</h2>
+      <ul>
+        <li><strong>In-App Purchases (StoreKit 2):</strong> Optional supporter cosmetics and tip-jar purchases are processed exclusively by Apple through the App Store. We never receive or store payment card or billing information.</li>
+        <li><strong>Local Notifications:</strong> Optional daily streak reminders are scheduled strictly on-device via Apple's <code>UNUserNotificationCenter</code>; no remote push token is collected.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Your Controls &amp; Data Deletion</h2>
+      <p>You stay in complete control of your data at all times inside <strong>Profile</strong>:</p>
+      <ul>
+        <li><strong>Export Career Data:</strong> Export a complete JSON backup of your stats and progress at any time.</li>
+        <li><strong>Disable iCloud Sync:</strong> Turn off iCloud Sync in Profile settings to keep all data strictly on-device.</li>
+        <li><strong>Delete All Data:</strong> Use <strong>Reset All Progress</strong> in Profile to permanently clear local progress and propagate a reset marker to your private iCloud sync state, or delete the app from your device.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Children's Privacy &amp; Contact</h2>
+      <p>AntiGravQuizUp is rated <strong>4+</strong>, contains curated trivia content with no user-generated public feeds, no third-party advertising, and does not knowingly collect personal data from children or any other users.</p>
+      <p>If you have questions about this Privacy Policy, please reach out via our <a href="support.html">Support page</a> or open an issue at <a href="https://github.com/Pmontbleau/antigravquizup-site/issues">github.com/Pmontbleau/antigravquizup-site/issues</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Paul Montbleau. AntiGravQuizUp for iOS. &middot;
+      <a href="index.html">Overview</a> &middot;
+      <a href="support.html">Support</a>
+    </div>
+  </footer>
+</body>
+</html>
